@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.header{
+    background-color: #222;
+    color:azure;
+    padding: 20px 20px;
+    display:flex;
+    justify-content:center;
+    position:sticky;
+    top:0;
+}
+.main{
+    min-height:calc(100hv-117hv);
+    display: flex;
+}
+.sidebar{
+    width: 21;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tab{
+    width: 50;
+    padding: 20px 5px;
+    background-color:  rgb(7, 184, 233);
+    margin: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+.tab:hover{
+    background-color: aquamarine;
+}
+.content{
+    width: 60%;
+    background-color: blueviolet;
+}
+.ads{
+    width: 19;
+    background-color: beige;
+    
+}
